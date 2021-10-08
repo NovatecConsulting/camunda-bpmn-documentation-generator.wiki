@@ -1,4 +1,8 @@
-# bla bla bla
+# Project goal
+
+
+
+# bla
 
 - Maven plugin
 
@@ -12,3 +16,12 @@
 * VCS: Git
 * Projectorganisation: GitHub
 * ...
+
+# Project members
+
+* Amir Hassan
+* Jens-Hilmar Bradt
+* Konstantin Wiens
+* Yannic Küster
+* Michael Schmitz
+
