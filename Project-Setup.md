@@ -1,11 +1,7 @@
 # Project goal
-JavaDoc for BPMN files
-
-
-# bla
+JavaDoc for BPMN files:
 
 - Maven plugin
-
 - Input: BPMN-File
 - Output: HTML similar to javadoc
 
@@ -24,4 +20,3 @@ JavaDoc for BPMN files
 * Konstantin Wiens
 * Yannic Küster
 * Michael Schmitz
-
