@@ -8,7 +8,7 @@ JavaDoc for BPMN files:
 # Softwarestack
 
 * Language: Kotlin and JavaScript
-* Build tool: Gradle
+* Build tool: Maven
 * VCS: Git
 * Projectorganisation: GitHub
 * ...
