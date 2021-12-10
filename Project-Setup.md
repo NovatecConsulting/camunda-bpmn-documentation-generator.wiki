@@ -13,6 +13,8 @@ JavaDoc for BPMN files:
 * Projectorganisation: GitHub
 * ...
 
+#Architecture
+
 # Project members
 
 * Amir Hassan
