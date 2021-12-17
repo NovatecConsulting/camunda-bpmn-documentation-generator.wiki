@@ -1,13 +1,13 @@
 # Beispielaufbau des Dokuments:
 
 ## Allgemeine Informationen / Common Informations
-* Name des Prozesses (techn. aus <bpmn:process ... name="Name des Processes" ... > )
-* ID des Prozesses  (tech. aus <bpmn:process id="id" ... > )
-* Version  (techn. aus <bpmn:process ... camunda:versionTag="Version"> ) (Optional, da Camunda-spezifisch)
+* Name des Prozesses (techn. aus \<bpmn:process ... name="Name des Processes" ... \> )
+* ID des Prozesses  (tech. aus \<bpmn:process id="id" ... \> )
+* Version  (techn. aus \<bpmn:process ... camunda:versionTag="Version"\> ) (Optional, da Camunda-spezifisch)
 
 ## Ziel  / Goal
 
-techn. aus der Dokumentation unterhalb des <bmpn:process>-Knotens (<bpmn:documentation>Hier wird das Prozessziel genannt</bpmn:documentation>)
+techn. aus der Dokumentation unterhalb des \<bmpn:process\>-Knotens (\<bpmn:documentation\>Hier wird das Prozessziel genannt \</bpmn:documentation\>)
 
 Beschreibe den Zweck des Prozessdokuments, den Zweck des Prozesses und den Umfang des Prozesses. 
 Es kann sinnvoll sein, eine Erklärung dazu einzuschließen, ob es sich dabei um einen Ist-Prozess oder einen Sein-Prozess handelt. 
@@ -21,7 +21,7 @@ Aufzählung der Eingabekriterien (nicht der konkreten Eingaben) für den Prozess
 ### Fragen:  
 * Was muss vorhanden sein, damit der Prozess erfolgreich beginnen kann?  
 * Welche Bedingungen müssen gegeben sein? 
-* Wie wird der Prozess gestartet? (Zeitpunkt, Aktion, …) 
+* Wie wird der Prozess gestartet? (Zeitpunkt, Aktion, ...) 
 * Geht dem Prozess ein anderer Prozess voran? 
 
 ## Eingaben 
