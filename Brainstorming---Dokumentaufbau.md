@@ -11,7 +11,7 @@ techn. aus der Dokumentation unterhalb des \<bmpn:process\>-Knotens (\<bpmn:docu
 
 Beschreibe den Zweck des Prozessdokuments, den Zweck des Prozesses und den Umfang des Prozesses. 
 Es kann sinnvoll sein, eine Erklärung dazu einzuschließen, ob es sich dabei um einen Ist-Prozess oder einen Sein-Prozess handelt. 
-Bsp.: Dieser Prozess beginnt, wenn <Beschreibung des Startpunkts> und endet, wenn <Beschreibung des Endpunkts>. 
+Bsp.: Dieser Prozess beginnt, wenn \<Beschreibung des Startpunkts\> und endet, wenn \<Beschreibung des Endpunkts\>. 
 Im Allgemeinen halte diesen Abschnitt kurz: 2-4 Sätze sind eine gute Richtlinie.
 
 ## Kriterien für den Beginn des Prozesses 
