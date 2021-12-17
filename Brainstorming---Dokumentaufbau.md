@@ -1,9 +1,9 @@
 # Beispielaufbau des Dokuments:
 
 ## Allgemeine Informationen / Common Informations
-* <Name des Prozesses> (techn. aus <bpmn:process ... name="Name des Processes" ... > )
-* <ID des Prozesses>  (tech. aus <bpmn:process id="id" ... > )
-* <Version>  (techn. aus <bpmn:process ... camunda:versionTag="Version"> ) (Optional, da Camunda-spezifisch)
+* Name des Prozesses (techn. aus <bpmn:process ... name="Name des Processes" ... > )
+* ID des Prozesses  (tech. aus <bpmn:process id="id" ... > )
+* Version  (techn. aus <bpmn:process ... camunda:versionTag="Version"> ) (Optional, da Camunda-spezifisch)
 
 ## Ziel  / Goal
 
