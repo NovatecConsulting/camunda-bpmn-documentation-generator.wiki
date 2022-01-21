@@ -15,7 +15,7 @@ JavaDoc for BPMN files:
 # Software Versions
 * Java: OpenJDK 14
 * Maven: 3.8.3
-* Gradle: 6.8
+* Gradle: 6.8 (upgrade to version 7 would cause an incompatibility with plugin "com.liferay.maven.plugin.builder")
 * Camunda Modeler: 4.12.0
 
 # Architecture
