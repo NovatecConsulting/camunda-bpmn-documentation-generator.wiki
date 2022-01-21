@@ -18,7 +18,7 @@ JavaDoc for BPMN files:
 * Gradle: 6.8
 * Camunda Modeler: 4.12.0
 
-#Architecture
+# Architecture
 
 # Project members
 
