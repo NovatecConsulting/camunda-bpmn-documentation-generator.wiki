@@ -11,7 +11,7 @@ JavaDoc for BPMN files:
 * Build tool: Gradle
 * VCS: Git
 * Projectorganisation: GitHub
-* ...
+* Camunda Modeler: Version 4.12.0
 
 #Architecture
 
