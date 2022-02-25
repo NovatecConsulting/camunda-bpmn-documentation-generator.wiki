@@ -6,4 +6,4 @@
 ## [Code Documentation](https://kotlinlang.org/docs/kotlin-doc.html)
 Kotlins documentation language is KDoc. HTML documentation can be generated from KDoc in source files via the tool Dokka.
 
-To generate the documentation for this project, use the gradle goal `./gradlew dokkaHtml`.
+To generate the documentation for this project, use the gradle goal `./gradlew dokkaHtml`. This will generate the html sources for the code documentation in the folder build/dokka/html.
