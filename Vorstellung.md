@@ -29,7 +29,8 @@ Warum benötigt man so etwas?
 
 ## Lessons learned
 
-* Kotlin (z.B. Data-Classes kennen keine Verarbeitung, ...)
+* Kotlin (z.B. Data-Classes kennen keine Vererbung, Formatierung, ...)
 * In einem Gradle-Build ein Maven-Plugin bauen (@Konstantin)
 * Java vs. JavaScripts (@Jens)
 * GitHub (Pull-Request und Tickets im selben Nummernkreis)
+
