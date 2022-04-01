@@ -12,13 +12,13 @@ Warum benötigt man so etwas?
 * Im BPMN-Modell ist vieles versteckt (z.B. Properties-Panel) und kann durch eine Doku sichtbarer werden.
 
 ## Technisch
-Github inkl. Action, Pages, Projects 
-IntelliJ 
-Gradle-Kotlin-Projekt welches im ersten Schritt ein Maven-Plugin erzeugt. 
-Maven deshalb, weil wir es im ITZBund-Kontext einsetzen wollen und wir dort Maven einsetzen.
-
-* Source-Code zeigen
+* Github inkl. Action, Pages, Projects 
+* IntelliJ 
+* Gradle-Kotlin-Projekt welches im ersten Schritt ein Maven-Plugin erzeugt. 
+  * Maven deshalb, weil wir es im ITZBund-Kontext einsetzen wollen und wir dort Maven einsetzen.
+* Wir zeigen den Source-Code (Projekte: dieses Gradle-Projekt und das Maven-Projekt zum Testen)
 * Ausführung des Builds.
+
 
 
 ## Ausblick
