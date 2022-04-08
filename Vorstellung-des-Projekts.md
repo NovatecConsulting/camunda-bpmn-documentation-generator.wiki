@@ -40,7 +40,10 @@ Warum benötigt man so etwas?
 * Java vs. JavaScripts (@Jens)
 
 ## Ausblick (@Micha)
+* während Jens Dienstzeit beim ITZBund einsetzen
+* Output verschönern
+* OpenSource => Stars geben :-p
 * weitere Ausgabeformate
 * weitere Felder
-* Formatierung der Dokumenten-Felder im BPMN-Modell.
+* Formatierung der Eingabe in der Dokumentations-Felder im BPMN-Modell (z.B. mittels Markdown oder ...)
 * zusätzlich ein Gradle-Plugin 
