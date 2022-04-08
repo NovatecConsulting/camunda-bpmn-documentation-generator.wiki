@@ -9,10 +9,11 @@
 
 
 ## Vision (@Micha)
-Was wollen wir erreichen?
-Automatische (während des CI) und aktuelle externe Dokumentation in verschiedenen Ausgabeformaten (HTML) eines BPMN-Modells.
+### Was wollen wir erreichen?
+Eine automatisiert generierte und dadurch relativ aktuelle extern verfügbare Dokumentation in diverse Ausgabeformaten für verschiedene Zielgruppen.
 
-Warum benötigt man so etwas?
+
+### Warum benötigt man so etwas?
 * Aussage - BPMN-Modelle sind doch selbsterklärend. Analogie zu JavaDoc: Was man nicht sieht, ist warum der Code etwas tut. (umschreiben)
 * Im BPMN-Modell ist vieles versteckt (z.B. Properties-Panel) und kann durch eine Doku sichtbarer werden.
 * Wenn man eine Dokumentation erstellt, muss das Zielpublikum beachtet werden. Eine Dokumentation für den Fachbereich enthält andere Information als eine Dokumentation für die Entwickler. 
