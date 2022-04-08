@@ -19,8 +19,10 @@ Warum benötigt man so etwas?
 * Github inkl. Action, Pages, Projects (wollten es OpenSource stellen) => keine zusätzliche Infrastruktur (wie z.B. Jira, Confluence, Jenkins). (@Yannic)
 * IntelliJ (insbesondere auch für die Kotlin-Integration) einsetzen. (@Yannic)
 * Kotlin, um mal etwas außerhalb der Java-Welt zu sehen und weil es insgesamt auch moderner ist, als die Java-Versionen (Ver. 8 bzw. 11) in unseren Kunden-Projekten.
-* Wie nutzen Gradle, weil (@Konstantin)
-* Gradle-Kotlin-Projekt welches im ersten Schritt ein Maven-Plugin erzeugt. 
+* Wir nutzen Gradle, weil wie es es auch kennenlernen werden wollen. (@Konstantin)
+  * Build-Tool
+  * Probleme:
+* Also ein Gradle-Kotlin-Projekt welches im ersten Schritt ein Maven-Plugin erzeugt. 
   * Maven deshalb, weil wir es im ITZBund-Kontext einsetzen wollen und wir dort Maven einsetzen.
 * Wir zeigen den Source-Code (Projekte: dieses Gradle-Projekt und das Maven-Projekt zum Testen)
    * Architektur 
