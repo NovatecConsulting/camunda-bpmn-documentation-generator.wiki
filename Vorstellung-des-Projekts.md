@@ -21,7 +21,7 @@ Warum benötigt man so etwas?
 * Kotlin, um mal etwas außerhalb der Java-Welt zu sehen und weil es insgesamt auch moderner ist, als die Java-Versionen (Ver. 8 bzw. 11) in unseren Kunden-Projekten.
 * Wir nutzen Gradle, weil wie es es auch kennenlernen werden wollen. (@Konstantin)
   * Build-Tool
-  * Probleme:
+  * Probleme und Herausforderungen.
 * Also ein Gradle-Kotlin-Projekt welches im ersten Schritt ein Maven-Plugin erzeugt. 
   * Maven deshalb, weil wir es im ITZBund-Kontext einsetzen wollen und wir dort Maven einsetzen.
 * Wir zeigen den Source-Code (Projekte: dieses Gradle-Projekt und das Maven-Projekt zum Testen)
