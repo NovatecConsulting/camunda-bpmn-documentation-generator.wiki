@@ -32,11 +32,11 @@ Warum benötigt man so etwas?
 * Ausführung des Maven-Builds auf einem zusätzlichen Projekt.
 
 ## Lessons learned
-
-* Kotlin (z.B. Data-Classes kennen keine Vererbung, Formatierung, ...)
+* GitHub-Projects (altes) (Pull-Request und Tickets im selben Nummernkreis) (@Yannic)
+* Kotlin (z.B. Data-Classes kennen keine Vererbung, Formatierung, ...) (@Amir)
+* Erwähnung: Frust mit Eclipse und Sonnenschein mit IntelliJ :-) 
 * In einem Gradle-Build ein Maven-Plugin bauen (@Konstantin)
 * Java vs. JavaScripts (@Jens)
-* GitHub (Pull-Request und Tickets im selben Nummernkreis)
 
 ## Ausblick
 * weitere Ausgabeformate
