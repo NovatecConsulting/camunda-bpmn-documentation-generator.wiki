@@ -23,12 +23,16 @@ Warum benötigt man so etwas?
 * Gradle-Kotlin-Projekt welches im ersten Schritt ein Maven-Plugin erzeugt. 
   * Maven deshalb, weil wir es im ITZBund-Kontext einsetzen wollen und wir dort Maven einsetzen.
 * Wir zeigen den Source-Code (Projekte: dieses Gradle-Projekt und das Maven-Projekt zum Testen)
-* Ausführung des Builds.
+   * Architektur 
+   * Vorgehen: Parsen - Transformieren - Ausgeben
+   * Zusätzliche Dokumentationen zu den Elementen wird im BPMN-Modell in einem Standard-Dokumentations-Felder des BPMN-Standards geschrieben.
+* Ausführung des Maven-Builds auf einem zusätzlichen Projekt.
 
 
 ## Ausblick
 * weitere Ausgabeformate
 * weitere Felder
+* Formatierung der Dokumenten-Felder im BPMN-Modell.
 * zusätzlich ein Gradle-Plugin 
  
 
