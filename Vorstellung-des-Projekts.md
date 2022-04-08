@@ -1,11 +1,14 @@
 ## Motivation
 (@Micha)
-* Im ITZBund-Projekt kam die Anforderung nach einer Dokumentation der Prozesse. Das BPMN alleine reicht nicht.
-* Modernere Technologien: Gradle, Kotlin => maven plugin
-* Zusammenarbeit außerhalb des ITZBund-Kontextes und über PAs/BAs hinweg
+* Amir, Jens, Konstantin und ich sind zusammen beim ITZBund im Projekt IT-Pluto
+* Im ITZBund-Projekt kam die Anforderung nach einer Dokumentation der Prozesse. 
+* Da wir seit Jahren nicht die allerneusten Technologien einsetzen und wir unser KnowHow auffrischen wollten, kam die Idee auf, uns ein gemeinsames sinnvolles internes Projekt zu schaffen.
+    * Buzzwords: Jboss, Java 8 (nun Java 11), JSF, Primefaces
+* Ziel war es neben modernere Technologien auch eine Zusammenarbeit außerhalb des ITZBund-Kontextes und über die BAs/PAs hinweg zu forcieren.
+* Als weiterer motivierter Mitstreiter stieß Yannic dazu.
 
 
-## Vision 
+## Vision (@Micha)
 Was wollen wir erreichen?
 Automatische (während des CI) und aktuelle externe Dokumentation in verschiedenen Ausgabeformaten (HTML) eines BPMN-Modells.
 
