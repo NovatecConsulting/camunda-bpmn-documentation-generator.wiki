@@ -1,4 +1,5 @@
 ## Motivation
+(@Micha)
 * Im ITZBund-Projekt kam die Anforderung nach einer Dokumentation der Prozesse. Das BPMN alleine reicht nicht.
 * Modernere Technologien: Gradle, Kotlin => maven plugin
 * Zusammenarbeit außerhalb des ITZBund-Kontextes und über PAs/BAs hinweg
