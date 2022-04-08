@@ -31,14 +31,6 @@ Warum benötigt man so etwas?
    * Zusätzliche Dokumentationen zu den Elementen wird im BPMN-Modell in einem Standard-Dokumentations-Felder des BPMN-Standards geschrieben.
 * Ausführung des Maven-Builds auf einem zusätzlichen Projekt.
 
-
-## Ausblick
-* weitere Ausgabeformate
-* weitere Felder
-* Formatierung der Dokumenten-Felder im BPMN-Modell.
-* zusätzlich ein Gradle-Plugin 
- 
-
 ## Lessons learned
 
 * Kotlin (z.B. Data-Classes kennen keine Vererbung, Formatierung, ...)
@@ -46,3 +38,8 @@ Warum benötigt man so etwas?
 * Java vs. JavaScripts (@Jens)
 * GitHub (Pull-Request und Tickets im selben Nummernkreis)
 
+## Ausblick
+* weitere Ausgabeformate
+* weitere Felder
+* Formatierung der Dokumenten-Felder im BPMN-Modell.
+* zusätzlich ein Gradle-Plugin 
