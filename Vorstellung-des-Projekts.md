@@ -35,11 +35,11 @@ Warum benötigt man so etwas?
 ## Lessons learned
 * GitHub-Projects (altes) (Pull-Request und Tickets im selben Nummernkreis) (@Yannic)
 * Kotlin (z.B. Data-Classes kennen keine Vererbung, Formatierung, ...) (@Amir)
-* Erwähnung: Frust mit Eclipse und Sonnenschein mit IntelliJ :-) 
+* Erwähnung: Frust mit Eclipse und Sonnenschein mit IntelliJ :-) (@Amir)
 * In einem Gradle-Build ein Maven-Plugin bauen (@Konstantin)
 * Java vs. JavaScripts (@Jens)
 
-## Ausblick
+## Ausblick (@Micha)
 * weitere Ausgabeformate
 * weitere Felder
 * Formatierung der Dokumenten-Felder im BPMN-Modell.
